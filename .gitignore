@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Personal information
+*.pdf
+*.docx
+*.doc
+
+# Datasets and collected records
+data/
+datasets/
+Dataset/
+
+# Local reports and test outputs
+reports/
+results/
+Results/
+
+# Backups
+app_before_render.py
+*.bak
